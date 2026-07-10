@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+frontend/node_modules/
+frontend/dist/
+files/million_test.csv
+files/tenmillion_test.csv
+.git/
+.env
+spark-warehouse/
+metastore_db/
+.DS_Store

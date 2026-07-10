@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+media/
+uploads/
+results/
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Large generated test data (regenerate via scripts/gen_data.py)
+files/million_test.csv
+files/tenmillion_test.csv
+
+# OS / editor
+.DS_Store
