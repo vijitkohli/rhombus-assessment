@@ -65,7 +65,7 @@ I tested with 1M and 10M rows. 1M runs in about 8 seconds locally.
 - Generated regexes are cached in redis and validated before use (compile check
   plus a guard against catastrophic-backtracking patterns), since they come from
   an LLM and get applied to every row.
-- Progress is real. Spark is lazy so the work only happens on `write()`, so I run
+- Progress updates are real. Spark is lazy so the work only happens on ` I run
   the write on a thread and poll Spark's task counters to get an actual
   percentage instead of faking it.
 
